@@ -1,0 +1,54 @@
+# Optional: Uncomment and configure for projects that deploy to Cloudflare
+#
+# name: Deploy
+#
+# on:
+#   push:
+#     branches: [main]
+#
+# jobs:
+#   build-and-deploy:
+#     runs-on: ubuntu-latest
+#     steps:
+#       - name: Checkout
+#         uses: actions/checkout@v4
+#
+#       - name: Setup pnpm
+#         uses: pnpm/action-setup@v2
+#         with:
+#           version: latest
+#
+#       - name: Setup Node.js
+#         uses: actions/setup-node@v4
+#         with:
+#           node-version: 20
+#           cache: 'pnpm'
+#
+#       - name: Install dependencies
+#         run: pnpm install --frozen-lockfile
+#
+#       - name: Build
+#         run: pnpm build
+#
+#       - name: Deploy to Cloudflare
+#         uses: cloudflare/wrangler-action@v3
+#         with:
+#           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+#
+# ---
+#
+# SETUP INSTRUCTIONS:
+#
+# 1. Add CLOUDFLARE_API_TOKEN to your repository secrets:
+#    - Go to Settings > Secrets and variables > Actions
+#    - Create a new repository secret named CLOUDFLARE_API_TOKEN
+#    - Paste your Cloudflare API token
+#
+# 2. Configure your wrangler.toml file with:
+#    - name = your project name
+#    - account_id = your Cloudflare account ID
+#    - dir = "_site" (11ty output directory)
+#
+# 3. Uncomment this file (remove the leading #)
+#
+# 4. Test by pushing to main and checking the Actions tab

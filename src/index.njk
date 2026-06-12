@@ -1,0 +1,30 @@
+---
+layout: layouts/base.njk
+title: Home
+---
+
+<section class="hero">
+  <div class="container">
+    <h1>[PROJECT_NAME]</h1>
+    <p>[PROJECT_DESCRIPTION]</p>
+  </div>
+</section>
+
+<section class="recent-posts">
+  <div class="container">
+    <h2>Recent Posts</h2>
+    <div class="post-list">
+      {% for post in collections.posts | slice(0, 5) %}
+        <article class="post-card">
+          <h3>
+            <a href="{{ post.url }}">{{ post.data.title }}</a>
+          </h3>
+          <time datetime="{{ post.data.date | htmlDateString }}">
+            {{ post.data.date | readableDate }}
+          </time>
+        </article>
+      {% endfor %}
+    </div>
+    <a href="/blog/" class="cta">View all posts</a>
+  </div>
+</section>

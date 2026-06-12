@@ -1,0 +1,27 @@
+{
+  "name": "@brimfield-labs/[PROJECT_NAME]",
+  "version": "0.0.1",
+  "description": "[PROJECT_DESCRIPTION]",
+  "type": "module",
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy",
+    "lint": "eslint . --ext .js,.njk",
+    "lint:fix": "eslint . --ext .js,.njk --fix",
+    "clean": "rm -rf _site"
+  },
+  "keywords": [
+    "brimfield-labs",
+    "eleventy",
+    "static-site"
+  ],
+  "author": "Adam Jolicoeur",
+  "license": "MIT",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.x",
+    "@eslint/js": "^9.x",
+    "eslint": "^9.x",
+    "eslint-config-prettier": "^9.x",
+    "prettier": "^3.x"
+  }
+}

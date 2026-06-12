@@ -1,0 +1,33 @@
+---
+layout: layouts/base.njk
+title: Blog
+permalink: /blog/
+---
+
+<section class="blog-archive">
+  <div class="container">
+    <h1>{{ title }}</h1>
+    
+    <div class="post-list">
+      {% for post in collections.posts %}
+        <article class="post-card">
+          <h2>
+            <a href="{{ post.url }}">{{ post.data.title }}</a>
+          </h2>
+          <time datetime="{{ post.data.date | htmlDateString }}">
+            {{ post.data.date | readableDate }}
+          </time>
+          {% if post.data.tags %}
+            <div class="post-tags">
+              {% for tag in post.data.tags %}
+                {% if tag !== 'post' %}
+                  <span class="tag">{{ tag }}</span>
+                {% endif %}
+              {% endfor %}
+            </div>
+          {% endif %}
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
