@@ -1,5 +1,5 @@
 {
-  "name": "@brimfield-labs/[PROJECT_NAME]",
+  "name": "project_name",
   "version": "0.0.1",
   "description": "[PROJECT_DESCRIPTION]",
   "type": "module",
@@ -11,7 +11,7 @@
     "clean": "rm -rf _site"
   },
   "keywords": [
-    "brimfield-labs",
+    "project_name",
     "eleventy",
     "static-site"
   ],
