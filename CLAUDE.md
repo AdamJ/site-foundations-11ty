@@ -21,7 +21,7 @@
 
 ## Project Structure
 
-```
+```text
 [PROJECT_NAME]/
 ├── src/
 │   ├── _includes/        # Nunjucks components and macros
@@ -81,6 +81,7 @@ Custom Nunjucks filters available in templates:
 ## Development Workflow
 
 ### Local setup
+
 ```bash
 pnpm install
 pnpm dev
@@ -89,12 +90,14 @@ pnpm dev
 The dev server watches all files in `src/` and rebuilds on changes.
 
 ### Before committing
+
 ```bash
 pnpm lint:fix    # Auto-fix linting issues
 pnpm build       # Full production build (checks for errors)
 ```
 
 ### Opening a PR
+
 1. Create a feature branch
 2. Make your changes (add posts, update templates, etc.)
 3. Run `pnpm lint:fix && pnpm build` locally
@@ -102,7 +105,8 @@ pnpm build       # Full production build (checks for errors)
 5. Once approved, merge
 
 ### Updating docs after merge
-Use the `sync-docs` skill: https://github.com/AdamJ/TimeTrackerPro/blob/main/.claude/SKILLS/sync-docs/SKILL.md
+
+Use the `sync-docs` skill: .claude/SKILLS/sync-docs/SKILL.md
 
 ## Build Output
 

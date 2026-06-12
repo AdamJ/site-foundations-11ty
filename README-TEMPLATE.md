@@ -5,22 +5,26 @@ Lean, battle-tested template for Brimfield Labs static sites and portfolios. ESL
 ## What's Inside
 
 **Config & tooling:**
+
 - ESLint (linting JavaScript and Nunjucks)
 - Prettier (consistent formatting)
 - Eleventy 3 (fast static site generation)
 - Nunjucks (reusable template components)
 
 **GitHub Actions:**
+
 - `test.yml` — Lint + build on every PR. Catches issues before merge.
 - `deploy.yml` — Optional Cloudflare deployment (commented out by default)
 
 **Documentation:**
+
 - `README.md` template — What the site is, how to run it
 - `CLAUDE.md` template — Tech stack, 11ty config, development workflow
 - `CHANGELOG.md` template — Tracked by PR using the sync-docs skill
 - `.github/PULL_REQUEST_TEMPLATE.md` — Guides contributors
 
 **Project structure:**
+
 - `src/_layouts/` — Base and post layouts
 - `src/_includes/` — Reusable Nunjucks components
 - `src/posts/` — Blog post markdown files (automatically collected)
@@ -29,6 +33,7 @@ Lean, battle-tested template for Brimfield Labs static sites and portfolios. ESL
 - `src/assets/` — Images, fonts, static files
 
 **Build metadata:**
+
 - `BUILD_METADATA.json` — Tracks commit hash + timestamp for versioning
 
 ## Getting Started
@@ -48,6 +53,7 @@ pnpm dev
 Open [http://localhost:8080](http://localhost:8080) in your browser.
 
 Then replace `[PROJECT_NAME]` and `[PROJECT_DESCRIPTION]` placeholders in:
+
 - `README.md`
 - `CLAUDE.md`
 - `CHANGELOG.md`
@@ -74,7 +80,7 @@ After completing significant work, run the `sync-docs` skill to update docs:
 
 ```bash
 # Claude Code with the sync-docs skill
-# https://github.com/AdamJ/TimeTrackerPro/blob/main/.claude/SKILLS/sync-docs/SKILL.md
+# .claude/SKILLS/sync-docs/SKILL.md
 ```
 
 It'll update README, CLAUDE.md, and CHANGELOG based on your actual changes.
@@ -92,6 +98,7 @@ pnpm clean         # Remove _site/ directory
 ## Versioning
 
 No semver. Track the "latest" using:
+
 - Commit hash (first 7 chars) visible in footer or metadata
 - Build timestamp from `BUILD_METADATA.json`
 - Check `CHANGELOG.md` for what changed in each merge

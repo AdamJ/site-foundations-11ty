@@ -21,6 +21,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 Initial setup of [PROJECT_NAME] with site-foundations-11ty template.
 
 ### Added
+
 - Eleventy 3 configuration with Nunjucks templates
 - Post collection and blog structure
 - Markdown and HTML page support

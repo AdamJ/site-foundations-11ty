@@ -35,7 +35,7 @@ Open [http://localhost:8080](http://localhost:8080) in your browser.
 
 ## Project Structure
 
-```
+```text
 src/
 ├── _includes/       # Nunjucks components and macros
 ├── _layouts/        # Page layouts
@@ -119,6 +119,7 @@ See `.github/workflows/deploy.yml` for optional Cloudflare automated deployment.
 ## Documentation
 
 See the extended documentation in [CLAUDE.md](./CLAUDE.md) for:
+
 - Detailed architecture and project structure
 - 11ty configuration options
 - Development workflow
@@ -126,7 +127,7 @@ See the extended documentation in [CLAUDE.md](./CLAUDE.md) for:
 
 ## Contributing
 
-When opening a pull request, use the PR template (automatically shown) and run the `sync-docs` skill to update documentation files before merging. See [.claude/SKILLS/sync-docs/SKILL.md](https://github.com/AdamJ/TimeTrackerPro/blob/main/.claude/SKILLS/sync-docs/SKILL.md) for details.
+When opening a pull request, use the PR template (automatically shown) and run the `sync-docs` skill to update documentation files before merging. See [.claude/SKILLS/sync-docs/SKILL.md](.claude/SKILLS/sync-docs/SKILL.md) for details.
 
 ## License
 

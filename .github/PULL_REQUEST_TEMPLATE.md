@@ -29,7 +29,7 @@ Closes #
 ### Documentation
 
 > Run the `sync-docs` skill with Claude to automatically update relevant files.
-> Reference: https://github.com/AdamJ/TimeTrackerPro/blob/main/.claude/SKILLS/sync-docs/SKILL.md
+> Reference: https://github.com/AdamJ/site-foundations-11ty/blob/main/.claude/SKILLS/sync-docs/SKILL.md
 
 - [ ] Any notable changes added to the `README.md`
 - [ ] `CHANGELOG.md` updated accordingly
